@@ -1,0 +1,34 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name": "Camiseta B\u00e1sica",
+      "price": 19.9,
+      "description": "Camiseta 100% algod\u00f3n",
+      "image": "assets/img/camiseta.jpg"
+    },
+    {
+      "id": "p2",
+      "name": "Gorra",
+      "price": 12.5,
+      "description": "Gorra ajustable",
+      "image": "assets/img/gorra.jpg"
+    },
+    {
+      "id": "p3",
+      "name": "Pantal\u00f3n",
+      "price": 39.99,
+      "description": "Pantal\u00f3n casual",
+      "image": "assets/img/pantalon.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "email": "test@ejemplo.com",
+      "password": "password",
+      "name": "Test User",
+      "token": "mock-token-123"
+    }
+  ]
+}
